@@ -249,6 +249,13 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius); padding: 24px;
 }
 .achievements h3 { font-size: 1rem; margin-bottom: 12px; }
+.certs ul { list-style: none; padding-left: 0; }
+.certs li {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 10px 0; margin: 0; border-top: 1px solid var(--border); color: var(--text);
+}
+.certs li:first-child { border-top: none; padding-top: 0; }
+.certs .link { margin-top: 0; }
 
 /* ---------- Contact / footer ---------- */
 .contact { padding-bottom: 80px; }
